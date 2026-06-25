@@ -1,0 +1,6 @@
+python D:/Luisina/Documents/DataScience/23andMe/scripts/run_QC.py --input D:/Luisina/Documents/DataScience/23andMe/data/raw/example_23andme.txt
+
+python D:/Luisina/Documents/DataScience/23andMe/scripts/run_ClinVar.py --raw D:/Luisina/Documents/DataScience/23andMe/data/raw/example_23andme.txt --clean D:/Luisina/Documents/DataScience/23andMe/data/processed/23andme_clean.parquet
+
+
+python D:/Luisina/Documents/DataScience/23andMe/scripts/run_PharmGKB.py --raw dD:/Luisina/Documents/DataScience/23andMe/data/raw/example_23andme.txt --clean D:/Luisina/Documents/DataScience/23andMe/data/processed/23andme_clean.parquet
