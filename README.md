@@ -138,7 +138,7 @@ Outputs:
 
 ```bash
 python scripts/run_ClinVar.py \
-    --raw data/raw/example.txt \
+    --raw data/raw/example_23andme.txt \
     --clean data/processed/23andme_clean.parquet
 ```
 
@@ -152,7 +152,7 @@ Outputs:
 
 ```bash
 python scripts/run_PharmGKB.py \
-    --raw data/raw/example.txt \
+    --raw data/raw/example_23andme.txt \
     --clean data/processed/23andme_clean.parquet
 ```
 
